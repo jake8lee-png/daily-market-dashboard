@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T23:45:15.612787+09:00",
-  "date": "2026-12-24",
+  "updated_at": "2026-12-25T10:57:37.819074+09:00",
+  "date": "2026-12-25",
   "sp500": {
-    "cur": 7418.58,
+    "cur": 7430.93,
     "prev": 7378.44,
     "dates": [
       "11-27",
@@ -46,11 +46,11 @@
       7349.16,
       7318.07,
       7378.44,
-      7418.58
+      7430.93
     ]
   },
   "nasdaq": {
-    "cur": 25191.15,
+    "cur": 25187.15,
     "prev": 25028.96,
     "dates": [
       "11-27",
@@ -94,11 +94,11 @@
       25017.28,
       24745.98,
       25028.96,
-      25191.15
+      25187.15
     ]
   },
   "vix": {
-    "cur": 15.4,
+    "cur": 14.82,
     "prev": 15.68,
     "dates": [
       "11-27",
@@ -142,11 +142,11 @@
       17.0,
       17.35,
       15.68,
-      15.4
+      14.82
     ]
   },
   "tnx": {
-    "cur": 5.02,
+    "cur": 5.03,
     "prev": 5.03,
     "dates": [
       "11-28",
@@ -168,7 +168,7 @@
       "12-21",
       "12-22",
       "12-23",
-      "12-24"
+      "12-25"
     ],
     "closes": [
       4.94,
@@ -190,7 +190,7 @@
       5.01,
       5.01,
       5.03,
-      5.02
+      5.03
     ]
   },
   "irx": {
@@ -216,7 +216,7 @@
       "12-21",
       "12-22",
       "12-23",
-      "12-24"
+      "12-25"
     ],
     "closes": [
       4.15,
@@ -242,10 +242,9 @@
     ]
   },
   "krw": {
-    "cur": 1334.08,
-    "prev": 1336.33,
+    "cur": 1333.06,
+    "prev": 1336.25,
     "dates": [
-      "11-27",
       "11-30",
       "12-01",
       "12-02",
@@ -264,10 +263,10 @@
       "12-21",
       "12-22",
       "12-23",
-      "12-24"
+      "12-24",
+      "12-25"
     ],
     "closes": [
-      1343.53,
       1331.47,
       1323.98,
       1327.48,
@@ -286,11 +285,12 @@
       1342.4,
       1331.51,
       1336.33,
-      1334.08
+      1336.25,
+      1333.06
     ]
   },
   "dxy": {
-    "cur": 106.08,
+    "cur": 106.06,
     "prev": 106.37,
     "dates": [
       "11-27",
@@ -334,13 +334,14 @@
       106.16,
       106.11,
       106.37,
-      106.08
+      106.06
     ]
   },
   "kospi_chart": {
     "cur": 5246.43,
-    "prev": 5223.44,
+    "prev": 5173.41,
     "dates": [
+      "11-26",
       "11-27",
       "11-30",
       "12-01",
@@ -359,10 +360,10 @@
       "12-18",
       "12-21",
       "12-22",
-      "12-23",
-      "12-24"
+      "12-23"
     ],
     "closes": [
+      4711.21,
       4915.68,
       5221.17,
       5284.58,
@@ -381,14 +382,14 @@
       5150.48,
       5290.34,
       5173.41,
-      5223.44,
-      5246.43
+      5223.44
     ]
   },
   "kosdaq_chart": {
     "cur": 737.23,
-    "prev": 740.53,
+    "prev": 744.27,
     "dates": [
+      "11-26",
       "11-27",
       "11-30",
       "12-01",
@@ -407,10 +408,10 @@
       "12-18",
       "12-21",
       "12-22",
-      "12-23",
-      "12-24"
+      "12-23"
     ],
     "closes": [
+      655.71,
       708.99,
       736.55,
       731.72,
@@ -429,8 +430,7 @@
       746.92,
       759.19,
       744.27,
-      740.53,
-      737.23
+      740.53
     ]
   },
   "kospi_stocks": [
@@ -498,39 +498,39 @@
   "kosdaq_stocks": [
     {
       "name": "에코프로비엠",
-      "price": "95,500",
-      "chg": -0.8,
-      "mcap": "9.3조"
+      "price": "94,300",
+      "chg": -1.3,
+      "mcap": "9.2조"
     },
     {
       "name": "HPSP",
-      "price": "42,150",
-      "chg": -0.6,
+      "price": "42,000",
+      "chg": -0.4,
       "mcap": "3.3조"
     },
     {
       "name": "휴젤",
-      "price": "202,500",
-      "chg": 1.0,
-      "mcap": "2.4조"
+      "price": "196,000",
+      "chg": -3.2,
+      "mcap": "2.3조"
     },
     {
       "name": "펄어비스",
-      "price": "29,150",
-      "chg": 3.0,
+      "price": "29,100",
+      "chg": -0.2,
       "mcap": "1.9조"
     },
     {
       "name": "클래시스",
-      "price": "26,350",
-      "chg": 3.1,
+      "price": "25,650",
+      "chg": -2.7,
       "mcap": "1.7조"
     },
     {
       "name": "루닛",
-      "price": "18,210",
-      "chg": -2.1,
-      "mcap": "0.4조"
+      "price": "13,800",
+      "chg": -24.2,
+      "mcap": "0.3조"
     },
     {
       "name": "엔켐",
@@ -542,105 +542,105 @@
   "sp500_stocks": [
     {
       "name": "Apple (AAPL)",
-      "price": "$343.28",
-      "chg": 0.2
-    },
-    {
-      "name": "Microsoft (MSFT)",
-      "price": "$464.15",
-      "chg": 0.9
-    },
-    {
-      "name": "NVIDIA (NVDA)",
-      "price": "$142.03",
-      "chg": 0.9
-    },
-    {
-      "name": "Amazon (AMZN)",
-      "price": "$274.09",
+      "price": "$342.43",
       "chg": 0.3
     },
     {
-      "name": "Alphabet (GOOGL)",
-      "price": "$292.46",
-      "chg": 1.1
+      "name": "Microsoft (MSFT)",
+      "price": "$460.21",
+      "chg": 0.3
     },
     {
-      "name": "Meta (META)",
-      "price": "$742.60",
-      "chg": 1.7
+      "name": "NVIDIA (NVDA)",
+      "price": "$140.81",
+      "chg": 4.4
     },
     {
-      "name": "Berkshire (BRK-B)",
-      "price": "$587.85",
-      "chg": 0.4
-    },
-    {
-      "name": "Broadcom (AVGO)",
-      "price": "$396.50",
-      "chg": -0.8
-    },
-    {
-      "name": "Tesla (TSLA)",
-      "price": "$394.50",
+      "name": "Amazon (AMZN)",
+      "price": "$273.24",
       "chg": 0.1
     },
     {
+      "name": "Alphabet (GOOGL)",
+      "price": "$289.42",
+      "chg": -0.2
+    },
+    {
+      "name": "Meta (META)",
+      "price": "$730.22",
+      "chg": -0.2
+    },
+    {
+      "name": "Berkshire (BRK-B)",
+      "price": "$585.42",
+      "chg": 0.2
+    },
+    {
+      "name": "Broadcom (AVGO)",
+      "price": "$399.65",
+      "chg": 2.8
+    },
+    {
+      "name": "Tesla (TSLA)",
+      "price": "$394.02",
+      "chg": 0.5
+    },
+    {
       "name": "JPMorgan (JPM)",
-      "price": "$311.38",
-      "chg": 0.8
+      "price": "$308.99",
+      "chg": 0.5
     }
   ],
   "nasdaq_stocks": [
     {
       "name": "Apple (AAPL)",
-      "price": "$343.28",
-      "chg": 0.2
-    },
-    {
-      "name": "Microsoft (MSFT)",
-      "price": "$464.15",
-      "chg": 0.9
-    },
-    {
-      "name": "NVIDIA (NVDA)",
-      "price": "$142.03",
-      "chg": 0.9
-    },
-    {
-      "name": "Amazon (AMZN)",
-      "price": "$274.09",
+      "price": "$342.43",
       "chg": 0.3
     },
     {
-      "name": "Alphabet (GOOGL)",
-      "price": "$292.46",
-      "chg": 1.1
+      "name": "Microsoft (MSFT)",
+      "price": "$460.21",
+      "chg": 0.3
     },
     {
-      "name": "Meta (META)",
-      "price": "$742.60",
-      "chg": 1.7
+      "name": "NVIDIA (NVDA)",
+      "price": "$140.81",
+      "chg": 4.4
     },
     {
-      "name": "Berkshire (BRK-B)",
-      "price": "$587.85",
-      "chg": 0.4
-    },
-    {
-      "name": "Broadcom (AVGO)",
-      "price": "$396.50",
-      "chg": -0.8
-    },
-    {
-      "name": "Tesla (TSLA)",
-      "price": "$394.50",
+      "name": "Amazon (AMZN)",
+      "price": "$273.24",
       "chg": 0.1
     },
     {
+      "name": "Alphabet (GOOGL)",
+      "price": "$289.42",
+      "chg": -0.2
+    },
+    {
+      "name": "Meta (META)",
+      "price": "$730.22",
+      "chg": -0.2
+    },
+    {
+      "name": "Berkshire (BRK-B)",
+      "price": "$585.42",
+      "chg": 0.2
+    },
+    {
+      "name": "Broadcom (AVGO)",
+      "price": "$399.65",
+      "chg": 2.8
+    },
+    {
+      "name": "Tesla (TSLA)",
+      "price": "$394.02",
+      "chg": 0.5
+    },
+    {
       "name": "JPMorgan (JPM)",
-      "price": "$311.38",
-      "chg": 0.8
+      "price": "$308.99",
+      "chg": 0.5
     }
   ],
   "sectors_kospi": [
@@ -676,11 +676,7 @@
   "sectors_kosdaq": [
     {
       "name": "게임/엔터",
-      "pct": 1.8
-    },
-    {
-      "name": "기계/장비",
-      "pct": 1.2
+      "pct": 0.2
     },
     {
       "name": "IT/반도체",
@@ -692,7 +688,11 @@
     },
     {
       "name": "2차전지",
-      "pct": -0.8
+      "pct": -1.3
+    },
+    {
+      "name": "기계/장비",
+      "pct": -5.0
     }
   ],
   "trading_daily": {
@@ -844,44 +844,44 @@
   ],
   "weekly": {
     "kospi_chart": {
-      "cur": 5246.43,
-      "w_ago": 5150.48,
-      "chg_pct": 1.86
+      "cur": 5223.44,
+      "w_ago": 5153.66,
+      "chg_pct": 1.35
     },
     "kosdaq_chart": {
-      "cur": 737.23,
-      "w_ago": 746.92,
-      "chg_pct": -1.3
+      "cur": 740.53,
+      "w_ago": 743.46,
+      "chg_pct": -0.39
     },
     "sp500": {
-      "cur": 7418.58,
+      "cur": 7430.93,
       "w_ago": 7301.33,
-      "chg_pct": 1.61
+      "chg_pct": 1.78
     },
     "nasdaq": {
-      "cur": 25191.15,
+      "cur": 25187.15,
       "w_ago": 24888.18,
-      "chg_pct": 1.22
+      "chg_pct": 1.2
     },
     "vix": {
-      "cur": 15.4,
+      "cur": 14.82,
       "w_ago": 17.39,
-      "chg_pct": -11.44
+      "chg_pct": -14.78
     },
     "krw": {
-      "cur": 1334.08,
-      "w_ago": 1338.8,
-      "chg_pct": -0.35
+      "cur": 1333.06,
+      "w_ago": 1342.4,
+      "chg_pct": -0.7
     },
     "dxy": {
-      "cur": 106.08,
+      "cur": 106.06,
       "w_ago": 106.29,
-      "chg_pct": -0.2
+      "chg_pct": -0.22
     },
     "tnx": {
-      "cur": 5.02,
+      "cur": 5.03,
       "w_ago": 4.98,
-      "chg_pct": 0.8
+      "chg_pct": 1.0
     },
     "kospi_stocks": [
       {
@@ -1013,28 +1013,28 @@
     "kosdaq_stocks": [
       {
         "name": "에코프로비엠",
-        "price": "95,500",
-        "chg_w": -3.5
+        "price": "94,300",
+        "chg_w": -4.9
       },
       {
         "name": "HPSP",
-        "price": "42,150",
-        "chg_w": -3.3
+        "price": "42,000",
+        "chg_w": -2.5
       },
       {
         "name": "클래시스",
-        "price": "26,350",
-        "chg_w": 4.4
+        "price": "25,650",
+        "chg_w": 0.4
       },
       {
         "name": "휴젤",
-        "price": "202,500",
-        "chg_w": 0.0
+        "price": "196,000",
+        "chg_w": -2.7
       },
       {
         "name": "펄어비스",
-        "price": "29,150",
-        "chg_w": 2.6
+        "price": "29,100",
+        "chg_w": 0.0
       },
       {
         "name": "엔켐",
@@ -1043,112 +1043,112 @@
       },
       {
         "name": "루닛",
-        "price": "18,210",
-        "chg_w": -3.9
+        "price": "13,800",
+        "chg_w": -30.5
       }
     ],
     "sp500_stocks": [
       {
         "name": "Apple (AAPL)",
-        "price": "$343.31",
-        "chg_w": 1.6
+        "price": "$342.43",
+        "chg_w": 4.2
       },
       {
         "name": "Microsoft (MSFT)",
-        "price": "$464.12",
-        "chg_w": 2.6
+        "price": "$460.21",
+        "chg_w": 4.8
       },
       {
         "name": "NVIDIA (NVDA)",
-        "price": "$142.10",
-        "chg_w": 0.6
+        "price": "$140.81",
+        "chg_w": 2.2
       },
       {
         "name": "Amazon (AMZN)",
-        "price": "$274.08",
-        "chg_w": 3.7
+        "price": "$273.24",
+        "chg_w": 5.3
       },
       {
         "name": "Alphabet (GOOGL)",
-        "price": "$292.25",
-        "chg_w": 3.5
+        "price": "$289.42",
+        "chg_w": 3.4
       },
       {
         "name": "Meta (META)",
-        "price": "$743.00",
-        "chg_w": 4.3
+        "price": "$730.22",
+        "chg_w": 3.8
       },
       {
         "name": "Berkshire (BRK-B)",
-        "price": "$587.82",
-        "chg_w": 2.0
+        "price": "$585.42",
+        "chg_w": 3.3
       },
       {
         "name": "Broadcom (AVGO)",
-        "price": "$396.59",
-        "chg_w": 1.4
+        "price": "$399.65",
+        "chg_w": 2.7
       },
       {
         "name": "Tesla (TSLA)",
-        "price": "$394.71",
-        "chg_w": 0.3
+        "price": "$394.02",
+        "chg_w": 4.8
       },
       {
         "name": "JPMorgan (JPM)",
-        "price": "$311.30",
-        "chg_w": 2.3
+        "price": "$308.99",
+        "chg_w": 2.7
       }
     ],
     "nasdaq_stocks": [
       {
         "name": "Apple (AAPL)",
-        "price": "$343.31",
-        "chg_w": 1.6
+        "price": "$342.43",
+        "chg_w": 4.2
       },
       {
         "name": "Microsoft (MSFT)",
-        "price": "$464.12",
-        "chg_w": 2.6
+        "price": "$460.21",
+        "chg_w": 4.8
       },
       {
         "name": "NVIDIA (NVDA)",
-        "price": "$142.10",
-        "chg_w": 0.6
+        "price": "$140.81",
+        "chg_w": 2.2
       },
       {
         "name": "Amazon (AMZN)",
-        "price": "$274.08",
-        "chg_w": 3.7
+        "price": "$273.24",
+        "chg_w": 5.3
       },
       {
         "name": "Alphabet (GOOGL)",
-        "price": "$292.25",
-        "chg_w": 3.5
+        "price": "$289.42",
+        "chg_w": 3.4
       },
       {
         "name": "Meta (META)",
-        "price": "$743.00",
-        "chg_w": 4.3
+        "price": "$730.22",
+        "chg_w": 3.8
       },
       {
         "name": "Berkshire (BRK-B)",
-        "price": "$587.82",
-        "chg_w": 2.0
+        "price": "$585.42",
+        "chg_w": 3.3
       },
       {
         "name": "Broadcom (AVGO)",
-        "price": "$396.59",
-        "chg_w": 1.4
+        "price": "$399.65",
+        "chg_w": 2.7
       },
       {
         "name": "Tesla (TSLA)",
-        "price": "$394.71",
-        "chg_w": 0.3
+        "price": "$394.02",
+        "chg_w": 4.8
       },
       {
         "name": "JPMorgan (JPM)",
-        "price": "$311.30",
-        "chg_w": 2.3
+        "price": "$308.99",
+        "chg_w": 2.7
       }
     ],
     "sectors_kospi": [
