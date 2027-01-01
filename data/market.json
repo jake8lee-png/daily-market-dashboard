@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T00:11:37.390916+09:00",
+  "updated_at": "2027-01-01T11:17:28.718504+09:00",
   "date": "2027-01-01",
   "sp500": {
-    "cur": 7298.01,
+    "cur": 7265.61,
     "prev": 7331.44,
     "dates": [
       "12-03",
@@ -46,11 +46,11 @@
       7418.97,
       7393.4,
       7331.44,
-      7298.01
+      7265.61
     ]
   },
   "nasdaq": {
-    "cur": 24593.72,
+    "cur": 24493.17,
     "prev": 24729.82,
     "dates": [
       "12-03",
@@ -94,11 +94,11 @@
       25090.63,
       24936.33,
       24729.82,
-      24593.72
+      24493.17
     ]
   },
   "vix": {
-    "cur": 17.73,
+    "cur": 17.69,
     "prev": 16.82,
     "dates": [
       "12-03",
@@ -142,11 +142,11 @@
       15.43,
       15.55,
       16.82,
-      17.73
+      17.69
     ]
   },
   "tnx": {
-    "cur": 5.17,
+    "cur": 5.2,
     "prev": 5.06,
     "dates": [
       "12-03",
@@ -190,11 +190,11 @@
       5.04,
       5.06,
       5.06,
-      5.17
+      5.2
     ]
   },
   "irx": {
-    "cur": 4.3,
+    "cur": 4.31,
     "prev": 4.3,
     "dates": [
       "12-03",
@@ -238,11 +238,11 @@
       4.31,
       4.32,
       4.3,
-      4.3
+      4.31
     ]
   },
   "krw": {
-    "cur": 1326.87,
+    "cur": 1330.31,
     "prev": 1330.55,
     "dates": [
       "12-03",
@@ -286,11 +286,11 @@
       1333.25,
       1337.14,
       1330.55,
-      1326.87
+      1333.61
     ]
   },
   "dxy": {
-    "cur": 107.17,
+    "cur": 107.45,
     "prev": 107.0,
     "dates": [
       "12-03",
@@ -334,7 +334,7 @@
       106.4,
       106.81,
       107.0,
-      107.18
+      107.45
     ]
   },
   "kospi_chart": {
@@ -542,105 +542,105 @@
   "sp500_stocks": [
     {
       "name": "Apple (AAPL)",
-      "price": "$338.89",
-      "chg": -0.3
+      "price": "$339.98",
+      "chg": -1.0
     },
     {
       "name": "Microsoft (MSFT)",
-      "price": "$459.39",
-      "chg": -0.6
+      "price": "$462.17",
+      "chg": 0.1
     },
     {
       "name": "NVIDIA (NVDA)",
-      "price": "$136.24",
-      "chg": -0.3
+      "price": "$136.67",
+      "chg": -2.5
     },
     {
       "name": "Amazon (AMZN)",
-      "price": "$270.26",
-      "chg": -0.6
+      "price": "$271.84",
+      "chg": -0.8
     },
     {
       "name": "Alphabet (GOOGL)",
-      "price": "$281.14",
-      "chg": -0.3
+      "price": "$282.05",
+      "chg": -1.2
     },
     {
       "name": "Meta (META)",
-      "price": "$699.99",
-      "chg": -0.7
+      "price": "$705.19",
+      "chg": -2.3
     },
     {
       "name": "Berkshire (BRK-B)",
-      "price": "$588.29",
-      "chg": -0.5
+      "price": "$591.36",
+      "chg": 0.1
     },
     {
       "name": "Broadcom (AVGO)",
-      "price": "$391.37",
-      "chg": -0.6
+      "price": "$393.69",
+      "chg": -1.1
     },
     {
       "name": "Tesla (TSLA)",
-      "price": "$387.61",
-      "chg": 0.0
+      "price": "$387.54",
+      "chg": 0.9
     },
     {
       "name": "JPMorgan (JPM)",
-      "price": "$306.45",
-      "chg": -0.6
+      "price": "$308.22",
+      "chg": -0.9
     }
   ],
   "nasdaq_stocks": [
     {
       "name": "Apple (AAPL)",
-      "price": "$338.89",
-      "chg": -0.3
+      "price": "$339.98",
+      "chg": -1.0
     },
     {
       "name": "Microsoft (MSFT)",
-      "price": "$459.39",
-      "chg": -0.6
+      "price": "$462.17",
+      "chg": 0.1
     },
     {
       "name": "NVIDIA (NVDA)",
-      "price": "$136.24",
-      "chg": -0.3
+      "price": "$136.67",
+      "chg": -2.5
     },
     {
       "name": "Amazon (AMZN)",
-      "price": "$270.26",
-      "chg": -0.6
+      "price": "$271.84",
+      "chg": -0.8
     },
     {
       "name": "Alphabet (GOOGL)",
-      "price": "$281.14",
-      "chg": -0.3
+      "price": "$282.05",
+      "chg": -1.2
     },
     {
       "name": "Meta (META)",
-      "price": "$699.99",
-      "chg": -0.7
+      "price": "$705.19",
+      "chg": -2.3
     },
     {
       "name": "Berkshire (BRK-B)",
-      "price": "$588.29",
-      "chg": -0.5
+      "price": "$591.36",
+      "chg": 0.1
     },
     {
       "name": "Broadcom (AVGO)",
-      "price": "$391.37",
-      "chg": -0.6
+      "price": "$393.69",
+      "chg": -1.1
     },
     {
       "name": "Tesla (TSLA)",
-      "price": "$387.61",
-      "chg": 0.0
+      "price": "$387.54",
+      "chg": 0.9
     },
     {
       "name": "JPMorgan (JPM)",
-      "price": "$306.45",
-      "chg": -0.6
+      "price": "$308.22",
+      "chg": -0.9
     }
   ],
   "sectors_kospi": [
@@ -854,34 +854,34 @@
       "chg_pct": 5.21
     },
     "sp500": {
-      "cur": 7298.01,
+      "cur": 7265.61,
       "w_ago": 7430.93,
-      "chg_pct": -1.79
+      "chg_pct": -2.22
     },
     "nasdaq": {
-      "cur": 24593.72,
+      "cur": 24493.17,
       "w_ago": 25187.15,
-      "chg_pct": -2.36
+      "chg_pct": -2.76
     },
     "vix": {
-      "cur": 17.73,
+      "cur": 17.69,
       "w_ago": 14.82,
-      "chg_pct": 19.64
+      "chg_pct": 19.37
     },
     "krw": {
-      "cur": 1326.87,
+      "cur": 1333.61,
       "w_ago": 1336.25,
-      "chg_pct": -0.7
+      "chg_pct": -0.2
     },
     "dxy": {
-      "cur": 107.18,
+      "cur": 107.45,
       "w_ago": 106.06,
-      "chg_pct": 1.06
+      "chg_pct": 1.31
     },
     "tnx": {
-      "cur": 5.17,
+      "cur": 5.2,
       "w_ago": 5.03,
-      "chg_pct": 2.78
+      "chg_pct": 3.38
     },
     "kospi_stocks": [
       {
@@ -1050,105 +1050,105 @@
     "sp500_stocks": [
       {
         "name": "Apple (AAPL)",
-        "price": "$338.88",
-        "chg_w": -2.0
+        "price": "$339.98",
+        "chg_w": -0.7
       },
       {
         "name": "Microsoft (MSFT)",
-        "price": "$459.44",
-        "chg_w": -1.5
+        "price": "$462.17",
+        "chg_w": 0.4
       },
       {
         "name": "NVIDIA (NVDA)",
-        "price": "$136.30",
-        "chg_w": -3.9
+        "price": "$136.67",
+        "chg_w": -2.9
       },
       {
         "name": "Amazon (AMZN)",
-        "price": "$270.31",
-        "chg_w": -1.4
+        "price": "$271.84",
+        "chg_w": -0.5
       },
       {
         "name": "Alphabet (GOOGL)",
-        "price": "$281.09",
-        "chg_w": -4.0
+        "price": "$282.05",
+        "chg_w": -2.5
       },
       {
         "name": "Meta (META)",
-        "price": "$700.15",
-        "chg_w": -5.0
+        "price": "$705.19",
+        "chg_w": -3.4
       },
       {
         "name": "Berkshire (BRK-B)",
-        "price": "$588.27",
-        "chg_w": 0.1
+        "price": "$591.36",
+        "chg_w": 1.0
       },
       {
         "name": "Broadcom (AVGO)",
-        "price": "$391.57",
-        "chg_w": -1.7
+        "price": "$393.69",
+        "chg_w": -1.5
       },
       {
         "name": "Tesla (TSLA)",
-        "price": "$387.91",
-        "chg_w": -1.4
+        "price": "$387.54",
+        "chg_w": -1.6
       },
       {
         "name": "JPMorgan (JPM)",
-        "price": "$306.45",
-        "chg_w": -1.6
+        "price": "$308.22",
+        "chg_w": -0.2
       }
     ],
     "nasdaq_stocks": [
       {
         "name": "Apple (AAPL)",
-        "price": "$338.88",
-        "chg_w": -2.0
+        "price": "$339.98",
+        "chg_w": -0.7
       },
       {
         "name": "Microsoft (MSFT)",
-        "price": "$459.44",
-        "chg_w": -1.5
+        "price": "$462.17",
+        "chg_w": 0.4
       },
       {
         "name": "NVIDIA (NVDA)",
-        "price": "$136.30",
-        "chg_w": -3.9
+        "price": "$136.67",
+        "chg_w": -2.9
       },
       {
         "name": "Amazon (AMZN)",
-        "price": "$270.31",
-        "chg_w": -1.4
+        "price": "$271.84",
+        "chg_w": -0.5
       },
       {
         "name": "Alphabet (GOOGL)",
-        "price": "$281.09",
-        "chg_w": -4.0
+        "price": "$282.05",
+        "chg_w": -2.5
       },
       {
         "name": "Meta (META)",
-        "price": "$700.15",
-        "chg_w": -5.0
+        "price": "$705.19",
+        "chg_w": -3.4
       },
       {
         "name": "Berkshire (BRK-B)",
-        "price": "$588.27",
-        "chg_w": 0.1
+        "price": "$591.36",
+        "chg_w": 1.0
       },
       {
         "name": "Broadcom (AVGO)",
-        "price": "$391.57",
-        "chg_w": -1.7
+        "price": "$393.69",
+        "chg_w": -1.5
       },
       {
         "name": "Tesla (TSLA)",
-        "price": "$387.91",
-        "chg_w": -1.4
+        "price": "$387.54",
+        "chg_w": -1.6
       },
       {
         "name": "JPMorgan (JPM)",
-        "price": "$306.45",
-        "chg_w": -1.6
+        "price": "$308.22",
+        "chg_w": -0.2
       }
     ],
     "sectors_kospi": [
